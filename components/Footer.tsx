@@ -90,31 +90,31 @@ export default function Footer() {
           <ul className="space-y-3 text-xs">
             <li>
               <a
-                href="tel:6362182550"
+                href="tel:9663904797"
                 className="flex items-center gap-2 hover:text-amber-400 transition-colors"
               >
                 <Phone size={14} className="text-amber-400" />
-                <span>+91 63621 82550</span>
+                <span>+91 9663904797</span>
               </a>
             </li>
             <li>
               <a
-                href="https://wa.me/916362182550"
+                href="https://wa.me/919663904797?text=Hi%20RR%20Tours%20and%20Travels,%20I%20want%20to%20plan%20a%20trip."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 hover:text-emerald-400 transition-colors"
               >
                 <MessageSquare size={14} className="text-emerald-400" />
-                <span>WhatsApp: 6362182550</span>
+                <span>WhatsApp: 9663904797</span>
               </a>
             </li>
             <li>
               <a
-                href="mailto:purundevadiga8055@gmail.com"
+                href="mailto:Raghu143devadiga@gmail.com"
                 className="flex items-center gap-2 hover:text-rose-400 transition-colors"
               >
                 <Mail size={14} className="text-rose-400" />
-                <span>purundevadiga8055@gmail.com</span>
+                <span>Raghu143devadiga@gmail.com</span>
               </a>
             </li>
             <li className="flex items-start gap-2 text-zinc-500 pt-1">

@@ -20,8 +20,8 @@ export default function Home() {
       title: "Tour Packages",
       description:
         "Sightseeing trips across Murudeshwar, Gokarna, Jog Falls, and coastal Karnataka.",
-      image:
-        "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80",
+      image: "/imagepage2.jpeg",
+      // "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80",
       icon: Compass,
     },
     {
@@ -41,36 +41,36 @@ export default function Home() {
       icon: Hotel,
     },
     {
-      title: "Flight & Train Assistance",
+      title: "Airport Pickup & Drop",
       description:
-        "Convenient travel booking, airport transfers, and local transit assistance.",
-      image:
-        "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+        "Punctual airport transfers, flight assistance, and hassle-free terminal drop-offs.",
+      image: "/imagepage5a.jpeg",
+      // "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
       icon: Plane,
     },
   ];
 
   const reviews = [
     {
-      name: "Suresh Kumar",
-      location: "Bengaluru",
+      name: "Akash Gupta",
+      // location: "Bengaluru",
       rating: 5,
       comment:
-        "Booked a 3-day coastal tour with RR Travels. The cab was spotless and the driver was punctual and courteous.",
+        "I had the pleasure of booking a taxi for a two day trip with Raghu(owner- RR tour&travels), and I must say, it was an absolutely fantastic experience from start to finish.I along with my parents were travelling to some of the divine places situated in the Western Ghats, Raghu went above and beyond to assist us throughout the journey, ensuring everything was seamless and comfortable.",
     },
     {
-      name: "Ananya Rao",
-      location: "Mangaluru",
+      name: "Hrushikesh K",
+      // location: "Mangaluru",
       rating: 5,
       comment:
-        "Super smooth hotel and cab booking for our family trip to Murudeshwar Temple. Highly recommended!",
+        "We had a wonderful trip with Raghu from RR Travels. He is an amazing driver—very calm, friendly, and professional. He took us smoothly from Mookambika to Murdeshwar and Udupi, and even showed us three extra temples on the way, which made the journey more special. His driving was safe, and he guided us nicely at every place. Overall, it was a great experience and excellent service. Highly recommend Raghu and RR Travels for anyone planning this route! Thanks Raghu!",
     },
     {
-      name: "Vikram Devadiga",
-      location: "Mumbai",
+      name: "Chigullapally Rahul",
+      // location: "Mumbai",
       rating: 5,
       comment:
-        "Best travel service in Murudeshwar. Direct WhatsApp communication made everything quick and easy.",
+        "We have taken RR cab services from Murdeshwar to Gokarna for 2 days, the trip was pleasant and Raghu brother has shown all places and explained as guide, also his driving was calm and talking to people was so respectful. Will recommend this service for anyone want cab services",
     },
   ];
 
@@ -96,7 +96,7 @@ export default function Home() {
 
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center space-y-6">
           <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 px-4 py-1.5 rounded-full text-amber-400 text-xs sm:text-sm font-semibold">
-            <MapPin size={14} /> Murudeshwar's Trusted Travel Partner
+            <MapPin size={14} /> Murudeshwar&apos;s Trusted Travel Partner
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold font-serif tracking-tight text-white uppercase leading-tight">
@@ -113,7 +113,7 @@ export default function Home() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
             <a
-              href="https://wa.me/916362182550?text=Hi%20RR%20Tours%20and%20Travels,%20I%20want%20to%20plan%20a%20trip."
+              href="https://wa.me/919663904797?text=Hi%20RR%20Tours%20and%20Travels,%20I%20want%20to%20plan%20a%20trip."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-8 py-3.5 rounded-full transition-all"
@@ -123,11 +123,11 @@ export default function Home() {
             </a>
 
             <a
-              href="tel:6362182550"
+              href="tel:9663904797"
               className="w-full sm:w-auto flex items-center justify-center gap-2 bg-zinc-900 border border-amber-500/40 hover:bg-zinc-800 text-amber-400 font-semibold px-8 py-3.5 rounded-full transition-all"
             >
               <Phone size={18} />
-              <span>Call +91 63621 82550</span>
+              <span>Call +91 9663904797</span>
             </a>
           </div>
         </div>
@@ -139,12 +139,13 @@ export default function Home() {
         className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
       >
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="relative h-[360px] sm:h-[450px] rounded-3xl overflow-hidden border border-zinc-800">
+          <div className="relative h-[280px] sm:h-[360px] md:h-[400px] lg:h-[450px] rounded-3xl overflow-hidden border border-zinc-800">
             <Image
-              src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=80"
+              // src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=80"
+              src="/imagepage1a.jpeg"
               alt="Road Trip"
               fill
-              className="object-cover"
+              className="object-contain object-center"
             />
           </div>
 
@@ -187,10 +188,12 @@ export default function Home() {
       {/* Services Section */}
       <section
         id="services"
-        className="py-24 bg-zinc-900/40 border-y border-zinc-800"
+        // className="py-24 bg-zinc-900/40 border-y border-zinc-800"
+        className="py-12 sm:py-14 md:py-16 lg:py-18 bg-zinc-900/40 border-y border-zinc-800"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center space-y-3 mb-16">
+          {/* <div className="text-center space-y-3 mb-16"> */}
+          <div className="text-center space-y-3 mb-8 sm:mb-10">
             <span className="text-amber-400 font-semibold uppercase tracking-widest text-xs">
               What We Offer
             </span>
@@ -207,13 +210,26 @@ export default function Home() {
                   key={idx}
                   className="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-amber-500/40 transition-all flex flex-col"
                 >
-                  <div className="relative h-48 w-full">
+                  {/* <div className="relative h-48 w-full">
                     <Image
                       src={item.image}
                       alt={item.title}
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-300"
                     />
+                    <div className="absolute top-3 right-3 bg-black/70 p-2 rounded-full text-amber-400">
+                      <Icon size={18} />
+                    </div>
+                  </div> */}
+                  <div className="relative w-full h-[200px] sm:h-[220px] md:h-[240px] lg:h-[200px]">
+                    <Image
+                      src={item.image}
+                      alt={item.title}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                      className="object-contain group-hover:scale-105 transition-transform duration-300"
+                    />
+
                     <div className="absolute top-3 right-3 bg-black/70 p-2 rounded-full text-amber-400">
                       <Icon size={18} />
                     </div>
@@ -228,7 +244,7 @@ export default function Home() {
                       </p>
                     </div>
                     <a
-                      href="https://wa.me/916362182550?text=Hi,%20I'm%20interested%20in%20"
+                      href="https://wa.me/919663904797?text=Hi%20RR%20Tours%20and%20Travels,%20"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-xs font-semibold text-amber-400 inline-flex items-center gap-1"
@@ -246,9 +262,13 @@ export default function Home() {
       {/* Reviews Section */}
       <section
         id="reviews"
-        className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+        // className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+        // className="py-12 sm:py-16 md:py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+        className="py-12 sm:py-14 md:py-16 lg:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
       >
-        <div className="text-center space-y-3 mb-16">
+        {/* <div className="text-center space-y-3 mb-16"> */}
+        {/* <div className="text-center space-y-3 mb-10 sm:mb-12 md:mb-16"> */}
+        <div className="text-center space-y-3 mb-8 sm:mb-10">
           <span className="text-amber-400 font-semibold uppercase tracking-widest text-xs">
             Testimonials
           </span>
@@ -283,6 +303,53 @@ export default function Home() {
           ))}
         </div>
       </section>
+      {/* Languages Section */}
+      {/* <section className="py-10 sm:py-12 md:py-14 bg-zinc-950 border-b border-zinc-800"> */}
+      {/* <section className="py-8 sm:py-10 md:py-12 bg-zinc-950 border-b border-zinc-800"> */}
+      <section className="py-8 sm:py-10 md:py-12 bg-zinc-950 border-b border-zinc-800">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          {/* <div className="text-center space-y-3 mb-10"> */}
+          {/* <div className="text-center space-y-3 mb-6 sm:mb-8"> */}
+          <div className="text-center space-y-3 mb-6 sm:mb-8">
+            <span className="text-amber-400 font-semibold uppercase tracking-widest text-xs">
+              Easy Communication
+            </span>
+
+            <h2 className="text-3xl sm:text-4xl font-bold font-serif text-white">
+              We Speak Your Language
+            </h2>
+
+            <p className="text-zinc-400 text-sm max-w-xl mx-auto">
+              Communicate with us comfortably in your preferred language while
+              planning your perfect journey.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+            {[
+              { native: "ಕನ್ನಡ", name: "Kannada" },
+              { native: "हिंदी", name: "Hindi" },
+              { native: "తెలుగు", name: "Telugu" },
+              { native: "தமிழ்", name: "Tamil" },
+              { native: "മലയാളം", name: "Malayalam" },
+              { native: "English", name: "English" },
+            ].map((language) => (
+              <div
+                key={language.name}
+                //   className="group p-5 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-900/80 transition-all text-center"
+                // >
+                className="group p-4 sm:p-5 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-900/80 transition-all text-center"
+              >
+                <div className="text-amber-400 text-xl sm:text-2xl font-semibold mb-2 group-hover:scale-105 transition-transform">
+                  {language.native}
+                </div>
+
+                <p className="text-xs text-zinc-400">{language.name}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Direct Contact Section */}
       <section id="contact" className="py-20 bg-black border-t border-zinc-800">
@@ -297,20 +364,18 @@ export default function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
             <a
-              href="tel:6362182550"
+              href="tel:9663904797"
               className="p-6 bg-zinc-900 rounded-2xl border border-zinc-800 hover:border-amber-400/50 transition flex flex-col items-center"
             >
               <div className="w-10 h-10 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center mb-3">
                 <Phone size={20} />
               </div>
               <span className="font-bold text-white text-sm">Direct Call</span>
-              <span className="text-xs text-zinc-400 mt-1">
-                +91 63621 82550
-              </span>
+              <span className="text-xs text-zinc-400 mt-1">+91 9663904797</span>
             </a>
 
             <a
-              href="https://wa.me/916362182550?text=Hi%20RR%20Tours%20and%20Travels"
+              href="https://wa.me/919663904797?text=Hi%20RR%20Tours%20and%20Travels"
               target="_blank"
               rel="noopener noreferrer"
               className="p-6 bg-zinc-900 rounded-2xl border border-zinc-800 hover:border-emerald-400/50 transition flex flex-col items-center"
@@ -323,7 +388,7 @@ export default function Home() {
             </a>
 
             <a
-              href="mailto:purundevadiga8055@gmail.com"
+              href="mailto:Raghu143devadiga@gmail.com"
               className="p-6 bg-zinc-900 rounded-2xl border border-zinc-800 hover:border-rose-400/50 transition flex flex-col items-center"
             >
               <div className="w-10 h-10 rounded-full bg-rose-500/10 text-rose-400 flex items-center justify-center mb-3">
@@ -331,12 +396,32 @@ export default function Home() {
               </div>
               <span className="font-bold text-white text-sm">Email</span>
               <span className="text-xs text-zinc-400 mt-1">
-                purundevadiga8055@gmail.com
+                Raghu143devadiga@gmail.com
               </span>
             </a>
           </div>
         </div>
       </section>
+      {/* Floating WhatsApp Button */}
+      {/* Floating WhatsApp Button */}
+      <a
+        href="https://wa.me/919663904797?text=Hi%20RR%20Tours%20and%20Travels,%20I%20want%20to%20plan%20a%20trip."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with RR Tours and Travels on WhatsApp"
+        // className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-lg shadow-emerald-500/30 transition-all duration-300 hover:scale-110"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-lg shadow-emerald-500/30 transition-all duration-300 hover:scale-110"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          // className="w-8 h-8 sm:w-9 sm:h-9"
+          className="w-5 h-5 sm:w-7 sm:h-7"
+        >
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.5 0 .17 5.33.17 11.88c0 2.09.55 4.13 1.59 5.93L.1 24l6.34-1.66a11.87 11.87 0 0 0 5.6 1.4h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.23-6.15-3.41-8.38ZM12.05 21.7h-.01a9.82 9.82 0 0 1-5.01-1.37l-.36-.21-3.76.98 1-3.67-.23-.38a9.82 9.82 0 0 1-1.51-5.18c0-5.42 4.41-9.83 9.84-9.83a9.77 9.77 0 0 1 6.96 2.89 9.78 9.78 0 0 1 2.88 6.97c0 5.42-4.41 9.83-9.83 9.83Zm5.39-7.37c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.26.49 1.69.63.71.23 1.35.2 1.86.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+        </svg>
+      </a>
 
       <Footer />
     </div>
