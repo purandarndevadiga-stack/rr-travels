@@ -53,21 +53,18 @@ export default function Home() {
   const reviews = [
     {
       name: "Akash Gupta",
-      // location: "Bengaluru",
       rating: 5,
       comment:
         "I had the pleasure of booking a taxi for a two day trip with Raghu(owner- RR tour&travels), and I must say, it was an absolutely fantastic experience from start to finish.I along with my parents were travelling to some of the divine places situated in the Western Ghats, Raghu went above and beyond to assist us throughout the journey, ensuring everything was seamless and comfortable.",
     },
     {
       name: "Hrushikesh K",
-      // location: "Mangaluru",
       rating: 5,
       comment:
         "We had a wonderful trip with Raghu from RR Travels. He is an amazing driver—very calm, friendly, and professional. He took us smoothly from Mookambika to Murdeshwar and Udupi, and even showed us three extra temples on the way, which made the journey more special. His driving was safe, and he guided us nicely at every place. Overall, it was a great experience and excellent service. Highly recommend Raghu and RR Travels for anyone planning this route! Thanks Raghu!",
     },
     {
       name: "Chigullapally Rahul",
-      // location: "Mumbai",
       rating: 5,
       comment:
         "We have taken RR cab services from Murdeshwar to Gokarna for 2 days, the trip was pleasant and Raghu brother has shown all places and explained as guide, also his driving was calm and talking to people was so respectful. Will recommend this service for anyone want cab services",
@@ -188,11 +185,9 @@ export default function Home() {
       {/* Services Section */}
       <section
         id="services"
-        // className="py-24 bg-zinc-900/40 border-y border-zinc-800"
         className="py-12 sm:py-14 md:py-16 lg:py-18 bg-zinc-900/40 border-y border-zinc-800"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* <div className="text-center space-y-3 mb-16"> */}
           <div className="text-center space-y-3 mb-8 sm:mb-10">
             <span className="text-amber-400 font-semibold uppercase tracking-widest text-xs">
               What We Offer
@@ -210,17 +205,6 @@ export default function Home() {
                   key={idx}
                   className="group rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 hover:border-amber-500/40 transition-all flex flex-col"
                 >
-                  {/* <div className="relative h-48 w-full">
-                    <Image
-                      src={item.image}
-                      alt={item.title}
-                      fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-300"
-                    />
-                    <div className="absolute top-3 right-3 bg-black/70 p-2 rounded-full text-amber-400">
-                      <Icon size={18} />
-                    </div>
-                  </div> */}
                   <div className="relative w-full h-[200px] sm:h-[220px] md:h-[240px] lg:h-[200px]">
                     <Image
                       src={item.image}
@@ -262,12 +246,8 @@ export default function Home() {
       {/* Reviews Section */}
       <section
         id="reviews"
-        // className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
-        // className="py-12 sm:py-16 md:py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
         className="py-12 sm:py-14 md:py-16 lg:py-18 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
       >
-        {/* <div className="text-center space-y-3 mb-16"> */}
-        {/* <div className="text-center space-y-3 mb-10 sm:mb-12 md:mb-16"> */}
         <div className="text-center space-y-3 mb-8 sm:mb-10">
           <span className="text-amber-400 font-semibold uppercase tracking-widest text-xs">
             Testimonials
@@ -304,12 +284,8 @@ export default function Home() {
         </div>
       </section>
       {/* Languages Section */}
-      {/* <section className="py-10 sm:py-12 md:py-14 bg-zinc-950 border-b border-zinc-800"> */}
-      {/* <section className="py-8 sm:py-10 md:py-12 bg-zinc-950 border-b border-zinc-800"> */}
       <section className="py-8 sm:py-10 md:py-12 bg-zinc-950 border-b border-zinc-800">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* <div className="text-center space-y-3 mb-10"> */}
-          {/* <div className="text-center space-y-3 mb-6 sm:mb-8"> */}
           <div className="text-center space-y-3 mb-6 sm:mb-8">
             <span className="text-amber-400 font-semibold uppercase tracking-widest text-xs">
               Easy Communication
@@ -336,8 +312,6 @@ export default function Home() {
             ].map((language) => (
               <div
                 key={language.name}
-                //   className="group p-5 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-900/80 transition-all text-center"
-                // >
                 className="group p-4 sm:p-5 rounded-2xl bg-zinc-900 border border-zinc-800 hover:border-amber-500/50 hover:bg-zinc-900/80 transition-all text-center"
               >
                 <div className="text-amber-400 text-xl sm:text-2xl font-semibold mb-2 group-hover:scale-105 transition-transform">
@@ -402,21 +376,17 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* Floating WhatsApp Button */}
-      {/* Floating WhatsApp Button */}
       <a
         href="https://wa.me/919663904797?text=Hi%20RR%20Tours%20and%20Travels,%20I%20want%20to%20plan%20a%20trip."
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with RR Tours and Travels on WhatsApp"
-        // className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-lg shadow-emerald-500/30 transition-all duration-300 hover:scale-110"
         className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 w-11 h-11 sm:w-14 sm:h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center shadow-lg shadow-emerald-500/30 transition-all duration-300 hover:scale-110"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 24 24"
           fill="currentColor"
-          // className="w-8 h-8 sm:w-9 sm:h-9"
           className="w-5 h-5 sm:w-7 sm:h-7"
         >
           <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.5 0 .17 5.33.17 11.88c0 2.09.55 4.13 1.59 5.93L.1 24l6.34-1.66a11.87 11.87 0 0 0 5.6 1.4h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.23-6.15-3.41-8.38ZM12.05 21.7h-.01a9.82 9.82 0 0 1-5.01-1.37l-.36-.21-3.76.98 1-3.67-.23-.38a9.82 9.82 0 0 1-1.51-5.18c0-5.42 4.41-9.83 9.84-9.83a9.77 9.77 0 0 1 6.96 2.89 9.78 9.78 0 0 1 2.88 6.97c0 5.42-4.41 9.83-9.83 9.83Zm5.39-7.37c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.26.49 1.69.63.71.23 1.35.2 1.86.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35Z" />
