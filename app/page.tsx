@@ -277,7 +277,7 @@ export default function Home() {
                 <span className="font-semibold text-white text-xs">
                   {r.name}
                 </span>
-                <span className="text-[11px] text-zinc-500">{r.location}</span>
+                {/* <span className="text-[11px] text-zinc-500">{r.location}</span> */}
               </div>
             </div>
           ))}
